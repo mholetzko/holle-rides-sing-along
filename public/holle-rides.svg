@@ -1,0 +1,19 @@
+<svg width="128" height="128" viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="128" height="128" rx="18" fill="black"/>
+  <g filter="url(#glow)">
+    <path d="M36 92V36H52V55H76V36H92V92H76V72H52V92H36Z" fill="white"/>
+    <path d="M52 92V72H76V92H52Z" fill="#B0B0B0"/>
+  </g>
+  <circle cx="64" cy="64" r="18" stroke="#FFFFFF" stroke-width="4" stroke-dasharray="6 6" opacity="0.4"/>
+  <path d="M64 48L69 64L64 80L59 64L64 48Z" fill="#FFFFFF" opacity="0.65"/>
+  <defs>
+    <filter id="glow" x="20" y="20" width="88" height="88" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+</svg>
+
